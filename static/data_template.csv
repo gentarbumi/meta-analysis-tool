@@ -1,0 +1,1 @@
+study_id,author,year,outcome,effect_size_type,effect_value,se_or_ci_lower,se_or_ci_upper,n_treated,n_control,group,extraction_condition,solvent,temperature_c,time_min,notes
